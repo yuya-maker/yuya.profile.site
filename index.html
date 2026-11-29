@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My profile</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <nav><a href="#about">自己紹介</a><a href="#interests">興味・趣味</a><a href="#message">メッセージ</a></nav>
+    <h1>My Portfolio</h1>
+    <p>yuyaのプロフィール</p>
+  </header>
+  <main>
+    <section id="about" class="card">
+      <h2>自己紹介</h2>
+      <p>こんにちは！大学で勉強しながら、ダンスに取り組んでいるyuyaと言います！</p>
+      <p>このサイトはHTML、CSS、JavaScriptを使って制作しました。</p>
+    </section>
+    <section id="interests" class="card">
+      <h2>興味・趣味</h2>
+      <div class="tags"><span>音楽</span><span>ダンス</span><span>物理学</span></div>
+      <p>好奇心をモットーに活動しています。</p>
+    </section>
+    <section id="message" class="card">
+      <h2>ひとことメッセージ</h2>
+      <p id="result" aria-live="polite">応援よろしくお願いします！</p>
+      <button id="changeButton" type="button">メッセージを変える</button>
+    </section>
+  </main>
+  <footer><small>© 2026 My profile</small></footer>
+</body>
+</html>
